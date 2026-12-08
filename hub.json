@@ -1,0 +1,92 @@
+{
+  "ArcadeUpdates": [
+    {
+      "Title": "Update 26.10.31",
+      "Subtitle": "Arcade System Update",
+      "Date": "October 31, 2026",
+      "Summary": "MAME 0.287, new arcade games, recoil and rumble for more games, off-screen reload and rebuilt launchers. See update-log.txt for the full list.",
+      "Image": ""
+    }
+  ],
+  "Announcements": [
+    {
+      "Title": "Welcome to Retro Deck Hub",
+      "Subtitle": "",
+      "Date": "",
+      "Summary": "News from the Retro Gunner team will show up here.",
+      "Image": ""
+    }
+  ],
+  "Tools": [
+    {
+      "Name": "Setup Tutorial",
+      "Path": "../!!!INSTRUCTIONS!!!",
+      "Arguments": "",
+      "Image": ""
+    },
+    {
+      "Name": "Retro Gunner Settings",
+      "Path": "Tools/Retro Gunner GUI.exe",
+      "Arguments": "",
+      "Image": ""
+    },
+    {
+      "Name": "Arcade Settings",
+      "Path": "Tools/LightGun Auto Config/Retro Gunner Auto.exe",
+      "Arguments": "",
+      "Image": ""
+    },
+    {
+      "Name": "Support",
+      "Path": "https://discord.com/invite/nQNr5WhFfp",
+      "Arguments": "",
+      "Image": ""
+    }
+  ],
+  "Store": [
+    {
+      "Name": "Retro Gunner",
+      "Url": "https://retrodeckhub.com/collections/retro-gunner",
+      "Image": "",
+      "Price": "",
+      "OldPrice": "",
+      "Discount": ""
+    },
+    {
+      "Name": "Retro Metal",
+      "Url": "https://retrodeckhub.com/collections/retro-metal",
+      "Image": "",
+      "Price": "",
+      "OldPrice": "",
+      "Discount": ""
+    },
+    {
+      "Name": "Retro Machine",
+      "Url": "https://retrodeckhub.com/collections/retro-machine",
+      "Image": "",
+      "Price": "",
+      "OldPrice": "",
+      "Discount": ""
+    },
+    {
+      "Name": "Accessories",
+      "Url": "https://retrodeckhub.com/collections/accessories",
+      "Image": "",
+      "Price": "",
+      "OldPrice": "",
+      "Discount": ""
+    }
+  ],
+  "Upcoming": [
+    {
+      "Name": "Update 26.10.31",
+      "Date": "Coming soon",
+      "Url": "https://retrodeckhub.com/",
+      "Image": "",
+      "Price": "",
+      "OldPrice": "",
+      "Discount": ""
+    }
+  ],
+  "RemoteUrl": ""
+}
