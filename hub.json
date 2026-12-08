@@ -1,4 +1,14 @@
 {
+  "TutorialsFolder": "../!!!INSTRUCTIONS!!!",
+  "Links": {
+    "Issues": "https://discord.gg/xR4mEAfxSS",
+    "Discord": "https://discord.gg/WYzjrrtPBx",
+    "AboutUs": "https://retrodeckhub.com",
+    "Youtube": "https://www.youtube.com/@Retrogunner.official",
+    "Instagram": "https://www.instagram.com/retrodeckhub",
+    "Facebook": "https://www.facebook.com/retrodeckhub/",
+    "Tiktok": "https://www.tiktok.com/@retrodeckhub"
+  },
   "ArcadeUpdates": [
     {
       "Title": "Update 26.10.31",
@@ -38,7 +48,7 @@
     },
     {
       "Name": "Support",
-      "Path": "https://discord.com/invite/nQNr5WhFfp",
+      "Path": "https://discord.gg/xR4mEAfxSS",
       "Arguments": "",
       "Image": ""
     }
