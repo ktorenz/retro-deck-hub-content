@@ -20,6 +20,27 @@
   ],
   "Announcements": [
     {
+      "Title": "Retro Gunner Rifle R4 moves to 2027",
+      "Subtitle": "Production update",
+      "Date": "",
+      "Summary": "Production of the Retro Gunner Rifle R4 is delayed because of regulation issues in the US and EU countries. The design is now subject to change: we planned to 3D print the shells, but we have decided to use ABS plastic instead. That means designing a mold for bulk production, which is a long process. Production therefore moves to 2027, and we cannot give a release date yet.",
+      "Image": "images/rifle-r4-delay.jpg"
+    },
+    {
+      "Title": "Our finalized Arcade Console",
+      "Subtitle": "Video coming soon",
+      "Date": "",
+      "Summary": "Here is our finalized Arcade Console. We will show it in a video soon. It is a true plug and play experience: calibrate your gun once, then play. The Arcade Console will also get downloadable content with extra games and game updates.",
+      "Image": "images/arcade-console.jpg"
+    },
+    {
+      "Title": "New USB receivers",
+      "Subtitle": "Room for four players",
+      "Date": "",
+      "Summary": "We are moving to new USB receivers for better spacing. Why the change? It lets us fit four players on one Arcade Console.",
+      "Image": "images/usb-receiver.jpg"
+    },
+    {
       "Title": "RETRO DECK HUB -- Your Home Arcade",
       "Subtitle": "",
       "Date": "",
