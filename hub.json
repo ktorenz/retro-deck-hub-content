@@ -11,6 +11,34 @@
   },
   "ArcadeUpdates": [
     {
+      "Title": "Choose your player mode",
+      "Subtitle": "Arcade System Update",
+      "Date": "",
+      "Summary": "You are now free to choose your player mode: 1, 2, 3 or 4 players. Yes, 4 players is now supported!",
+      "Image": "images/player-modes.jpg"
+    },
+    {
+      "Title": "CRT effect on more systems",
+      "Subtitle": "Arcade System Update",
+      "Date": "",
+      "Summary": "The CRT effect is now applied to PS1, PS2, MAME and other arcade games. You can still turn it off in our Tools.",
+      "Image": "images/crt-effect.jpg"
+    },
+    {
+      "Title": "Our own recoil and rumble engine",
+      "Subtitle": "Arcade System Update",
+      "Date": "",
+      "Summary": "We no longer use MameHooker. We built our own fork of HOTR for more robust recoil and rumble synchronization.",
+      "Image": "images/recoil-sync.jpg"
+    },
+    {
+      "Title": "Help and Support inside the arcade",
+      "Subtitle": "Arcade System Update",
+      "Date": "",
+      "Summary": "Help, support and tutorials are now easy to reach inside the arcade system. Click the Avatar icon to open the menu settings, then go to Help and Support.",
+      "Image": "images/help-and-support.jpg"
+    },
+    {
       "Title": "Update 26.10.31",
       "Subtitle": "Arcade System Update",
       "Date": "October 31, 2026",
